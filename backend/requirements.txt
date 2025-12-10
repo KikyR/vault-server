@@ -1,0 +1,4 @@
+flask
+hvac
+requests
+flask_cors
